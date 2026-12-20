@@ -97,7 +97,7 @@
  },
  {
   "date": "2026-11-26",
-  "agents": 9,
+  "agents": 10,
   "applied": 1,
   "dataeng": 0,
   "evals": 6,
@@ -167,13 +167,13 @@
   "evals": 8,
   "frameworks": 0,
   "infra": 3,
-  "models": 39,
-  "multimodal": 18,
+  "models": 41,
+  "multimodal": 19,
   "prompting": 0,
   "rag": 6,
   "releases": 10,
   "safety": 3,
-  "training": 4
+  "training": 5
  },
  {
   "date": "2026-12-01",
@@ -385,7 +385,7 @@
  },
  {
   "date": "2026-12-14",
-  "agents": 31,
+  "agents": 32,
   "applied": 0,
   "dataeng": 2,
   "evals": 15,
