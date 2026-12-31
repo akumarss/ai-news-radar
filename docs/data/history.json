@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "agents": 10,
-  "applied": 0,
-  "dataeng": 1,
-  "evals": 8,
-  "frameworks": 0,
-  "infra": 3,
-  "models": 41,
-  "multimodal": 19,
-  "prompting": 0,
-  "rag": 6,
-  "releases": 10,
-  "safety": 3,
-  "training": 5
- },
- {
   "date": "2026-12-01",
   "agents": 7,
   "applied": 0,
@@ -183,13 +167,13 @@
   "evals": 7,
   "frameworks": 3,
   "infra": 4,
-  "models": 21,
+  "models": 20,
   "multimodal": 5,
   "prompting": 1,
   "rag": 0,
-  "releases": 12,
+  "releases": 11,
   "safety": 3,
-  "training": 3
+  "training": 2
  },
  {
   "date": "2026-12-12",
@@ -241,8 +225,8 @@
  },
  {
   "date": "2026-12-15",
-  "agents": 21,
-  "applied": 3,
+  "agents": 20,
+  "applied": 2,
   "dataeng": 1,
   "evals": 10,
   "frameworks": 0,
@@ -263,7 +247,7 @@
   "evals": 15,
   "frameworks": 2,
   "infra": 15,
-  "models": 53,
+  "models": 54,
   "multimodal": 24,
   "prompting": 0,
   "rag": 4,
@@ -481,18 +465,18 @@
  },
  {
   "date": "2026-12-30",
-  "agents": 3,
+  "agents": 5,
   "applied": 0,
   "dataeng": 0,
-  "evals": 0,
+  "evals": 1,
   "frameworks": 1,
-  "infra": 0,
-  "models": 2,
-  "multimodal": 1,
+  "infra": 1,
+  "models": 4,
+  "multimodal": 2,
   "prompting": 0,
   "rag": 1,
-  "releases": 3,
+  "releases": 5,
   "safety": 0,
-  "training": 2
+  "training": 3
  }
 ]
